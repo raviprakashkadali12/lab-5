@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Course Enrollment Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Online Course Enrollment Management System</h1>
+    <p>Lab Experiment 5 | RAVI PRAKASH KADALI  | 2600033497| Section 12</p>
+  </header>
+
+  <main>
+    <section class="card controls">
+      <div>
+        <label for="department">Department</label>
+        <select id="department"></select>
+      </div>
+      <div>
+        <label for="course">Course</label>
+        <select id="course"></select>
+      </div>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <h2>Enrollment Summary</h2>
+      <ul>
+        <li>Selected Department: <strong id="selected"></strong></li>
+        <li>Students: <strong id="students"></strong></li>
+        <li><span id="courseLabel"></span> Students: <strong id="courseStudents"></strong></li>
+        <li>Total Enrolled in <span id="countLabel"></span>: <strong id="total"></strong></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Student Records</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Roll Number</th><th>Student Name</th><th>Course</th><th>Department</th><th>Status</th></tr>
+          </thead>
+          <tbody id="records"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

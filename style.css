@@ -1,0 +1,17 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", Arial, sans-serif; background: #f3f4f6; color: #1f2937; }
+header { background: #8b0000; color: #fff; text-align: center; padding: 24px 16px; }
+header h1 { font-size: 1.6rem; margin-bottom: 6px; }
+main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.card h2 { font-size: 1.15rem; margin-bottom: 12px; }
+.controls { display: flex; flex-wrap: wrap; gap: 24px; }
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+select { min-width: 200px; padding: 8px; font-size: 1rem; }
+ul { list-style: none; line-height: 2; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #d1d5db; padding: 10px; text-align: left; }
+th { background: #f9fafb; }
+.Enrolled { color: #166534; font-weight: 600; }
+.Pending { color: #92400e; font-weight: 600; }
